@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - EcoManage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header style="position: relative;">
+        <button onclick="history.back()" class="btn-back">
+            &larr; Back
+        </button>
+        <h1>EcoManage</h1>
+    </header>
+
+    <main class="main-content">
+        <div class="card">
+            <div class="card-header">
+                <h2>Welcome Back</h2>
+                <p>Login to your account to continue</p>
+            </div>
+            <form action="login.php" method="post">    
+                <div class="form-group">
+                    <label class="form-label" for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+            <div class="text-center mt-4">
+                <p style="font-size: 0.9rem; color: var(--text-muted);">
+                    Don't have an account? <a href="register.html" class="auth-link">Register here</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

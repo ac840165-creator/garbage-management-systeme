@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Complaint - EcoManage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header style="position: relative;">
+        <button onclick="history.back()" class="btn-back">
+            &larr; Back
+        </button>
+        <h1>EcoManage</h1>
+    </header>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="status.php">Check Status</a>
+    </nav>
+
+    <main class="main-content">
+        <div class="card" style="max-width: 600px;">
+            <div class="card-header">
+                <h2>Report an Issue</h2>
+                <p>Help us identify garbage collection issues in your area.</p>
+            </div>
+            <form action="add_complaint.php" method="post">   
+                <div class="form-group">
+                    <label class="form-label" for="location">Location Details</label>
+                    <input type="text" id="location" name="location" placeholder="e.g., Street Name, Landmark" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="description">Issue Description</label>
+                    <textarea id="description" name="description" placeholder="Please provide specific details about the issue..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Submit Report</button>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>
